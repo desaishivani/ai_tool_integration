@@ -1,0 +1,1 @@
+Notes: Focus this quarter on triage automation, sentiment tracking, and weekly risk rollups. Pilot in two regions.

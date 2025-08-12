@@ -1,0 +1,1 @@
+QA: Signup screen freezes if the email contains a plus sign. Repro rate 70%. Needs fix before launch.

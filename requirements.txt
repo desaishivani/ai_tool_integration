@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+nltk>=3.9
+yake>=0.4.8
+transformers>=4.42
+accelerate>=0.33
+torch>=2.3
+sentencepiece>=0.2
+tqdm>=4.66
+streamlit>=1.36
+python-dotenv>=1.0

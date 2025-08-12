@@ -1,0 +1,1 @@
+Team discussed automating ticket triage using AI. Goals: reduce manual work, improve response time, track sentiment in user feedback weekly. Next step: small pilot.
