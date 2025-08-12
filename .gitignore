@@ -2,3 +2,9 @@
 __pycache__/
 data/processed/*.csv
 data/processed/*.db
+.venv/
+__pycache__/
+*.pyc
+data/processed/*.csv
+data/processed/*.db
+.streamlit/
